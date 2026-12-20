@@ -1,0 +1,16 @@
+beautifulsoup4
+opencv-python
+PyAudio
+PyAutoGUI
+pyjokes
+PyQt5
+pyttsx3
+pywhatkit
+pywikihow
+requests
+SpeechRecognition
+speedtest-cli
+wikipedia
+pywin32
+Pillow
+pyperclip
